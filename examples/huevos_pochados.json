@@ -1,0 +1,45 @@
+{
+ "name": "Huevos pochados",
+ "prepTime": 300,
+ "totalTime": 1800,
+ "yield": {
+  "value": 4,
+  "unitText": "piece"
+ },
+ "tools": [
+  "TM7",
+  "TM6"
+ ],
+ "ingredients": [
+  "1500 g de agua tibia",
+  "4 huevos (o de 1 a 6)",
+  "1 rebanada de pan por huevo",
+  "5 g de mantequilla por rebanada",
+  "sal marina, al gusto",
+  "pimienta negra recién molida, al gusto"
+ ],
+ "steps": [
+  "Ponga 1500 g de agua tibia en el vaso y precaliente Calentar/75°C/vel 1 hasta que el agua alcance 75°C. Mientras tanto, ponga en el cestillo 4 huevos (o de 1 a 6) enteros, con cáscara. La cantidad de agua no cambia con el número de huevos.",
+  "Cuando el agua esté a 75°C, detenga la máquina, introduzca el cestillo con los huevos en el vaso, cierre la tapa y cocine 14 min/75°C/vel 1. El tiempo es el mismo para 1 o 6 huevos.",
+  "Retire el cestillo con la muesca de la espátula y escurra. Mientras los huevos se templan, tueste 1 rebanada de pan por huevo y unte cada una con 5 g de mantequilla.",
+  "Golpee suavemente cada huevo, ábralo y vacíelo sobre una tostada. Sazone con sal marina y pimienta negra recién molida y sirva inmediatamente."
+ ],
+ "links": [
+  {
+   "1500 g de agua tibia": 0,
+   "4 huevos (o de 1 a 6)": 1
+  },
+  {
+   "huevos": 1
+  },
+  {
+   "1 rebanada de pan por huevo": 2,
+   "5 g de mantequilla": 3
+  },
+  {
+   "sal marina": 4,
+   "pimienta negra recién molida": 5
+  }
+ ],
+ "hints": "Basada en un video de huevos «poché» en la TM6: precalentar el agua a 75°C, añadir los huevos con cáscara en el cestillo y cocinar 14 min.\n• Cantidad de huevos: de 1 a 6 (los que quepan en el cestillo sin amontonarse). El agua (1500 g) y el tiempo (14 min) NO cambian: cada huevo se cuece en un baño a 75°C constante.\n• No reduzca las raciones en la app: Cookidoo bajaría también el agua y los huevos no quedarían cubiertos. Deje la receta en 4 y ponga menos huevos.\n• Son huevos a baja temperatura: clara cuajada pero tierna y yema líquida y sedosa.\n• Huevos directo del refrigerador: sume 1-2 min. Huevos XL: ~1 min más. Para yema más firme: 16-18 min.\n• El video usa el modo Al vacío (Sous-vide) del TM6: si lo prefiere, programe manualmente Al vacío/14 min/75°C. Las recetas creadas en Cookidoo no admiten ese modo como paso guiado, por eso se indica la cocción equivalente a 75°C."
+}

@@ -1,0 +1,113 @@
+{
+ "recipeContent": {
+  "instructions": [
+   [
+    {
+     "type": "TEXT",
+     "text": "Ponga "
+    },
+    {
+     "type": "INGREDIENT",
+     "text": "250 g de cebolla morada",
+     "settings": {
+      "description": "250 g de cebolla morada"
+     }
+    },
+    {
+     "type": "TEXT",
+     "text": " en el vaso y trocee "
+    },
+    {
+     "type": "TTS",
+     "text": "4 seg/vel 5",
+     "settings": {
+      "time": 4,
+      "time-unit": "s",
+      "speed": "5"
+     }
+    },
+    {
+     "type": "TEXT",
+     "text": ". Baje los restos hacia el fondo del vaso con la espátula."
+    }
+   ],
+   [
+    {
+     "type": "TEXT",
+     "text": "Añada "
+    },
+    {
+     "type": "INGREDIENT",
+     "text": "20 g de mantequilla",
+     "settings": {
+      "description": "20 g de mantequilla"
+     }
+    },
+    {
+     "type": "TEXT",
+     "text": " y sofría sin cubilete, con el cestillo sobre la tapa, "
+    },
+    {
+     "type": "TTS",
+     "text": "12 min/120°C/giro inverso/vel cuchara",
+     "settings": {
+      "time": 720,
+      "time-unit": "s",
+      "temperature": "120",
+      "temperature-unit": "C",
+      "speed": "soft",
+      "direction": "CCW"
+     }
+    },
+    {
+     "type": "TEXT",
+     "text": ", hasta que la "
+    },
+    {
+     "type": "INGREDIENT",
+     "text": "cebolla",
+     "settings": {
+      "description": "de cebolla morada",
+      "notes": "overuse"
+     }
+    },
+    {
+     "type": "TEXT",
+     "text": " esté dorada."
+    }
+   ],
+   [
+    {
+     "type": "TEXT",
+     "text": "Añada "
+    },
+    {
+     "type": "INGREDIENT",
+     "text": "10 g de harina de trigo",
+     "settings": {
+      "description": "10 g de harina de trigo"
+     }
+    },
+    {
+     "type": "TEXT",
+     "text": " y cocine "
+    },
+    {
+     "type": "TTS",
+     "text": "1 min/100°C/vel 1",
+     "settings": {
+      "time": 60,
+      "time-unit": "s",
+      "temperature": "100",
+      "temperature-unit": "C",
+      "speed": "1"
+     }
+    },
+    {
+     "type": "TEXT",
+     "text": "."
+    }
+   ]
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "name": "Sopa crema de cebolla",
+ "prepTime": 300,
+ "totalTime": 1800,
+ "yield": {
+  "value": 4,
+  "unitText": "portion"
+ },
+ "tools": [
+  "TM7",
+  "TM6"
+ ],
+ "ingredients": [
+  "250 g de cebolla morada, en cuartos",
+  "20 g de mantequilla",
+  "10 g de harina de trigo",
+  "400 g de leche",
+  "250 g de agua",
+  "1 cdta de sal",
+  "¼ cdta de pimienta negra molida",
+  "cilantro fresco picado, para decorar"
+ ],
+ "steps": [
+  "Ponga 250 g de cebolla morada en el vaso y trocee 4 seg/vel 5. Baje los restos hacia el fondo del vaso con la espátula.",
+  "Añada 20 g de mantequilla y sofría sin cubilete, con el cestillo sobre la tapa, 12 min/120°C/giro inverso/vel cuchara, hasta que la cebolla esté dorada.",
+  "Añada 10 g de harina de trigo y cocine 1 min/100°C/vel 1.",
+  "Añada 400 g de leche y cocine 5 min/90°C/vel 2.",
+  "Añada 250 g de agua, 1 cdta de sal y ¼ cdta de pimienta negra molida y cocine 8 min/90°C/vel 1.",
+  "Triture 1 min/vel 5-10 aumentando progresivamente la velocidad. Rectifique de sal.",
+  "Justo antes de servir, triture 10 seg/vel 10 con el cubilete puesto para dejar la crema bien lisa y cremosa. Sirva en platos hondos y decore con cilantro fresco picado."
+ ],
+ "links": [
+  {
+   "250 g de cebolla morada": 0
+  },
+  {
+   "20 g de mantequilla": 1
+  },
+  {
+   "10 g de harina de trigo": 2
+  },
+  {
+   "400 g de leche": 3
+  },
+  {
+   "250 g de agua": 4,
+   "1 cdta de sal": 5,
+   "¼ cdta de pimienta negra molida": 6
+  },
+  {},
+  {
+   "cilantro fresco picado": 7
+  }
+ ],
+ "hints": "Adaptación a Thermomix de una «onion cream soup» casera.\n• Es una sopa, no una salsa: queda líquida, para servir en plato hondo.\n• Para un sabor más tostado, use el modo Dorar (TM6/TM7) en el paso 2, o dore la cebolla en sartén y continúe en el vaso.\n• La cebolla morada triturada con leche da un color rosado grisáceo; con cebolla blanca queda más clara.\n• No cocine la leche a más de 90°C: puede subir y derramarse.\n• Más espesa: use 20 g de harina o 50 g menos de agua. Más sabor: 1 diente de ajo con la cebolla o caldo en lugar de agua."
+}

@@ -1,0 +1,41 @@
+{
+ "recipeId": "01XXXXXXXXXXXXXXXXXXXXXXXX",
+ "authorId": "00000000-0000-0000-0000-000000000000",
+ "modifiedAt": "2026-10-28T01:28:06.538Z",
+ "createdAt": "2026-10-27T21:47:45.145Z",
+ "status": "ACTIVE",
+ "workStatus": "PRIVATE",
+ "recipeContent": {
+  "name": "Sopa crema de cebolla",
+  "image": "https://assets.tmecosys.com/image/upload/{transformation}/...",
+  "recipeIngredient": [
+   "250 g de cebolla morada, en cuartos",
+   "20 g de mantequilla",
+   "10 g de harina de trigo",
+   "400 g de leche",
+   "250 g de agua",
+   "1 cdta de sal",
+   "¼ cdta de pimienta negra molida",
+   "cilantro fresco picado, para decorar"
+  ],
+  "recipeInstructions": [
+   "Ponga 250 g de cebolla morada en el vaso y trocee 4 seg/vel 5. Baje los restos hacia el fondo del vaso con la espátula.",
+   "Añada 20 g de mantequilla y sofría sin cubilete, con el cestillo sobre la tapa, 12 min/120°C/giro inverso/vel cuchara, hasta que la cebolla esté dorada.",
+   "Añada 10 g de harina de trigo y cocine 1 min/100°C/vel 1.",
+   "Añada 400 g de leche y cocine 5 min/90°C/vel 2.",
+   "Añada 250 g de agua, 1 cdta de sal y ¼ cdta de pimienta negra molida y cocine 8 min/90°C/vel 1.",
+   "Triture 1 min/vel 5-10 aumentando progresivamente la velocidad. Rectifique de sal.",
+   "Justo antes de servir, triture 10 seg/vel 10 con el cubilete puesto para dejar la crema bien lisa y cremosa. Sirva en platos hondos y decore con cilantro fresco picado."
+  ],
+  "totalTime": "PT30M",
+  "prepTime": "PT5M",
+  "tool": [
+   "TM7",
+   "TM6"
+  ],
+  "recipeYield": {
+   "value": 4,
+   "unitText": "portion"
+  }
+ }
+}

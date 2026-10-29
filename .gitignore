@@ -1,0 +1,6 @@
+.env
+secrets/
+*.id.json
+cookies.json
+__pycache__/
+dump*.png
