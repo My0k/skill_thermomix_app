@@ -38,7 +38,7 @@ if __name__ == "__main__":
     if not args:
         sys.exit(__doc__)
     spec = args[0]
-    R = json.load(open(spec))
+    R = json.load(open(spec, encoding="utf-8"))
     id_file = os.path.splitext(spec)[0] + ".id.json"
     steps = build(R)
     for i, s in enumerate(steps, 1):

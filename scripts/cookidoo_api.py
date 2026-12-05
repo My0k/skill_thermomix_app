@@ -53,7 +53,7 @@ def credentials():
         if "BW_SESSION" not in env and os.path.exists(sess_file):
             env["BW_SESSION"] = open(sess_file).read().strip()
         item = json.loads(subprocess.run(["bw", "get", "item", item_id], capture_output=True,
-                                         text=True, env=env, check=True).stdout)
+                                         text=True, encoding="utf-8", env=env, check=True).stdout)
         return item["login"]["username"], item["login"]["password"]
     raise RuntimeError("Faltan credenciales: define COOKIDOO_EMAIL y COOKIDOO_PASSWORD, o COOKIDOO_BW_ITEM")
 
